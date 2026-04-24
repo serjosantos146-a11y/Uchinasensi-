@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensibilidade Uchinaffz 🎯🔥</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        principal: '#dc2626',
+                        escuro: '#111827',
+                        claro: '#f9fafb'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .conteudo-borda {
+                @apply border-2 border-principal/20 rounded-xl shadow-lg;
+            }
+            .texto-sombra {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+            }
+            .botao-animado {
+                @apply transition-all duration-300 hover:scale-105 active:scale-95;
+            }
+        }
+    </style>
+</head>
+<body class="bg-escuro text-claro min-h-screen">
+    <!-- Cabeçalho -->
+    <header class="bg-gradient-to-r from-principal to-red-800 py-6 px-4 text-center">
+        <h1 class="text-[clamp(1.8rem,5vw,3rem)] font-bold texto-sombra">🎯 SENSIBILIDADE UCHINAFFZ</h1>
+        <p class="text-lg opacity-90 mt-2">Configurado especialmente para <strong>POCO X6 PRO</strong></p>
+        <div class="mt-3 bg-white/20 inline-block px-4 py-1 rounded-full">
+            <span class="font-semibold">📢 5 MIL INSCRITOS! OBRIGADO POR TODO APOIO! 🎉</span>
+        </div>
+    </header>
+
+    <main class="px-4 py-6 max-w-4xl mx-auto">
+        <!-- Seção Principal -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-4 flex items-center gap-2">
+                <i class="fa fa-star text-principal"></i>
+                SENSIBILIDADE PRINCIPAL CALIBRADA
+            </h2>
+            <div class="bg-gray-800 p-5 conteudo-borda">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div>
+                        <p class="text-lg mb-2"><strong>DPI:</strong> <span class="text-principal font-bold">480</span></p>
+                        <p class="text-lg mb-2"><strong>Velocidade do Ponteiro:</strong> <span class="text-principal font-bold">100%</span></p>
+                        <p class="text-lg"><strong>Tamanho do Botão de Tiro:</strong> <span class="text-principal font-bold">52%</span></p>
+                    </div>
+                    <div class="space-y-2">
+                        <p><strong>Geral:</strong> <span class="text-principal font-bold">188</span></p>
+                        <p><strong>Ponto Vermelho:</strong> <span class="text-principal font-bold">176</span></p>
+                        <p><strong>Mira 2x:</strong> <span class="text-principal font-bold">158</span></p>
+                        <p><strong>Mira 4x:</strong> <span class="text-principal font-bold">142</span></p>
+                        <p><strong>Mira 8x/AMW:</strong> <span class="text-principal font-bold">125</span></p>
+                        <p><strong>Câmera Livre:</strong> <span class="text-principal font-bold">95</span></p>
+                    </div>
+                </div>
+                <button onclick="copiarTexto(this)" data-texto="DPI: 480 | Velocidade: 100% | Botão de tiro: 52% | Geral: 188 | Ponto Vermelho: 176 | Mira 2x: 158 | Mira 4x: 142 | Mira 8x: 125 | Câmera Livre: 95" class="mt-4 bg-principal px-5 py-2 rounded-lg font-semibold botao-animado">
+                    <i class="fa fa-copy mr-2"></i> Copiar Configuração
+                </button>
+            </div>
+        </section>
+
+        <!-- Pacote de Sensibilidades -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-4 flex items-center gap-2">
+                <i class="fa fa-cog text-principal"></i>
+                📦 PACK DE SENSIBILIDADES
+            </h2>
+
+            <!-- Opção 1 -->
+            <div class="bg-gray-800 p-5 conteudo-borda mb-5">
+                <h3 class="text-xl font-bold text-principal mb-3">🚀 OPÇÃO 1 - ULTRA RÁPIDA</h3>
+                <p class="mb-2">Ideal para combate corpo a corpo, movimentos ágeis e trocas rápidas.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                    <div>
+                        <p><strong>DPI:</strong> 550</p>
+                        <p><strong>Velocidade do Ponteiro:</strong> 120%</p>
+                        <p><strong>Botão de Tiro:</strong> 48%</p>
+                    </div>
+                    <div>
+                        <p><strong>Geral:</strong> 200</p>
+                        <p><strong>Ponto Vermelho:</strong> 192</p>
+                        <p><strong>Mira 2x:</strong> 178</p>
+                        <p><strong>Mira 4x:</strong> 160</p>
+                        <p><strong>Mira 8x:</strong> 138</p>
+                        <p><strong>Câmera Livre:</strong> 110</p>
+                    </div>
+                </div>
+                <button onclick="copiarTexto(this)" data-texto="ULTRA RÁPIDA | DPI: 550 | Velocidade: 120% | Botão: 48% | Geral: 200 | Ponto Vermelho: 192 | Mira 2x: 178 | Mira 4x: 160 | Mira 8x: 138 | Câmera: 110" class="mt-4 bg-principal/80 px-4 py-2 rounded-lg font-semibold botao-animado">
+                    <i class="fa fa-copy mr-2"></i> Copiar
+                </button>
+            </div>
+
+            <!-- Opção 2 -->
+            <div class="bg-gray-800 p-5 conteudo-borda mb-5">
+                <h3 class="text-xl font-bold text-principal mb-3">⚖️ OPÇÃO 2 - EQUILIBRADA</h3>
+                <p class="mb-2">Funciona bem em todas as distâncias, ótima para quem está começando ou prefere controle.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                    <div>
+                        <p><strong>DPI:</strong> 440</p>
+                        <p><strong>Velocidade do Ponteiro:</strong> 90%</p>
+                        <p><strong>Botão de Tiro:</strong> 55%</p>
+                    </div>
+                    <div>
+                        <p><strong>Geral:</strong> 172</p>
+                        <p><strong>Ponto Vermelho:</strong> 160</p>
+                        <p><strong>Mira 2x:</strong> 145</p>
+                        <p><strong>Mira 4x:</strong> 128</p>
+                        <p><strong>Mira 8x:</strong> 112</p>
+                        <p><strong>Câmera Livre:</strong> 82</p>
+                    </div>
+                </div>
+                <button onclick="copiarTexto(this)" data-texto="EQUILIBRADA | DPI: 440 | Velocidade: 90% | Botão: 55% | Geral: 172 | Ponto Vermelho: 160 | Mira 2x: 145 | Mira 4x: 128 | Mira 8x: 112 | Câmera: 82" class="mt-4 bg-principal/80 px-4 py-2 rounded-lg font-semibold botao-animado">
+                    <i class="fa fa-copy mr-2"></i> Copiar
+                </button>
+            </div>
+
+            <!-- Opção 3 -->
+            <div class="bg-gray-800 p-5 conteudo-borda">
+                <h3 class="text-xl font-bold text-principal mb-3">🎯 OPÇÃO 3 - ALTA PRECISÃO</h3>
+                <p class="mb-2">Perfeita para tiros de longa distância, mira fixa e máxima precisão.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                    <div>
+                        <p><strong>DPI:</strong> 410</p>
+                        <p><strong>Velocidade do Ponteiro:</strong> 75%</p>
+                        <p><strong>Botão de Tiro:</strong> 60%</p>
+                    </div>
+                    <div>
+                        <p><strong>Geral:</strong> 155</p>
+                        <p><strong>Ponto Vermelho:</strong> 140</p>
+                        <p><strong>Mira 2x:</strong> 125</p>
+                        <p><strong>Mira 4x:</strong> 110</p>
+                        <p><strong>Mira 8x:</strong> 95</p>
+                        <p><strong>Câmera Livre:</strong> 70</p>
+                    </div>
+                </div>
+                <button onclick="copiarTexto(this)" data-texto="ALTA PRECISÃO | DPI: 410 | Velocidade: 75% | Botão: 60% | Geral: 155 | Ponto Vermelho: 140 | Mira 2x: 125 | Mira 4x: 110 | Mira 8x: 95 | Câmera: 70" class="mt-4 bg-principal/80 px-4 py-2 rounded-lg font-semibold botao-animado">
+                    <i class="fa fa-copy mr-2"></i> Copiar
+                </button>
+            </div>
+        </section>
+
+        <!-- Dicas Importantes -->
+        <section class="bg-gradient-to-r from-red-900/30 to-gray-800 p-5 conteudo-borda mb-8">
+            <h2 class="text-xl font-bold mb-3 flex items-center gap-2">
+                <i class="fa fa-lightbulb-o text-yellow-400"></i>
+                💡 DICAS IMPORTANTES
+            </h2>
+            <ul class="space-y-2 list-disc list-inside">
+                <li>Deixe o jogo no modo <strong>Gráficos Suaves</strong> e <strong>Quadros por Segundo no Máximo</strong> para melhor resposta.</li>
+                <li>Se a mira passar da cabeça, diminua a velocidade do ponteiro em 5 pontos de cada vez.</li>
+                <li>Se a mira ficar pesada, aumente a velocidade ou o DPI gradualmente.</li>
+                <li>Todas as configurações foram testadas especialmente para a tela de 120Hz do Poco X6 Pro.</li>
+            </ul>
+        </section>
+
+        <!-- Mensagem de Agradecimento -->
+        <section class="bg-gradient-to-r from-principal/10 to-principal/30 p-5 rounded-xl text-center">
+            <h2 class="text-2xl font-bold mb-3">🎉 OBRIGADO POR 5 MIL INSCRITOS! 🎉</h2>
+            <p class="text-lg">Essa conquista é nossa! Obrigado por todo o apoio, carinho e por me acompanharem desde o começo. Continuem comigo que tem muito mais conteúdo bom vindo por aí! ❤️🙏</p>
+            <p class="mt-3 font-semibold text-principal">Inscreva-se no canal <strong>Uchinaffz</strong> para não perder nenhuma novidade! 🔔</p>
+        </section>
+    </main>
+
+    <footer class="bg-escuro/80 py-4 text-center text-sm text-gray-400 mt-8 border-t border-gray-700">
+        <p>© 2025 Sensibilidade Uchinaffz | Configurações exclusivas para POCO X6 PRO</p>
+    </footer>
+
+    <script>
+        // Função para copiar texto
+        function copiarTexto(botao) {
+            const texto = botao.getAttribute('data-texto');
+            
+            navigator.clipboard.writeText(texto).then(() => {
+                const textoOriginal = botao.innerHTML;
+                botao.innerHTML = '<i class="fa fa-check mr-2"></i> Copiado! ✅';
+                botao.classList.remove('bg-principal', 'bg-principal/80');
+                botao.classList.add('bg-green-600');
+
+                setTimeout(() => {
+                    botao.innerHTML = textoOriginal;
+                    botao.classList.remove('bg-green-600');
+                    if(texto.includes('ULTRA') || texto.includes('EQUILIBRADA') || texto.includes('ALTA')) {
+                        botao.classList.add('bg-principal/80');
+                    } else {
+                        botao.classList.add('bg-principal');
+                    }
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
+
